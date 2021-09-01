@@ -1,2 +1,3 @@
 Welcome to the discord-ban-appeal wiki!
-This space is a WIP!
+
+Find pages regarding the various features on the pannel to the right.
